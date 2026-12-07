@@ -306,16 +306,13 @@ app.get("/preserve/:intentId", (req, res) => {
   if (!row) {
     return res.status(404).json({
       found: false,
-      intent_id: intentId,
     });
   }
 
   return res.json({
     found: true,
-    intent_id: intentId,
     txHash: row.txHash,
     digest: row.digest,
-    order: row.order,
     created_at: row.created_at,
     viewUrl: `https://basescan.org/tx/${row.txHash}`,
   });
