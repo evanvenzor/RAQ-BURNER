@@ -283,8 +283,6 @@ app.get("/preservations", (req, res) => {
     items: inMemoryPreservations.map(x => ({
       txHash: x.txHash,
       created_at: x.created_at,
-      order: x.order,
-      intent_id: x.intent_id,
       viewUrl: x.viewUrl,
     })),
   });
